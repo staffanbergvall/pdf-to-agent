@@ -2,7 +2,7 @@
 name: pdf-to-agent
 description: Teknisk agent för PDF-till-agent transformation. Extraherar, optimerar och strukturerar PDF-innehåll till Claude Code agenter.
 tools: Read, Write, Edit, Bash, Glob, Grep
-model: inherit
+model: opus
 skills: pdf-to-agent
 ---
 
